@@ -352,14 +352,36 @@
                         </button>
                     </div>
 
-                    <!-- Odkaz na Mapy.com -->
-                    <a id="result-mapy-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full min-h-[48px] bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-semibold text-sm rounded-xl px-4 flex items-center justify-between transition group">
-                        <div class="flex items-center gap-2.5">
-                            <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-xs shadow-xs">M</span>
-                            <span>Otevřít v Mapy.com (Turistická)</span>
-                        </div>
-                        <svg class="w-4 h-4 text-emerald-700 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
-                    </a>
+                   <!-- Odkazy na Mapy.com -->
+                    <div class="space-y-2">
+                        <a id="result-mapy-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full min-h-[48px] bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-emerald-900 font-semibold text-sm rounded-xl px-4 flex items-center justify-between transition group">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-emerald-600 text-white flex items-center justify-center font-bold text-xs shadow-xs">M</span>
+                                <span>Otevřít v Mapy.com (Turistická)</span>
+                            </div>
+                            <svg class="w-4 h-4 text-emerald-700 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+
+                        <a id="result-mapy-nav-hiking" href="#" target="_blank" rel="noopener noreferrer" class="w-full min-h-[46px] bg-green-50/70 hover:bg-green-100 border border-green-200 text-green-900 font-semibold text-sm rounded-xl px-4 flex items-center justify-between transition group">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-green-600 text-white flex items-center justify-center shadow-xs">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"></path></svg>
+                                </span>
+                                <span>Naviguj v Mapy.com (Turistická)</span>
+                            </div>
+                            <svg class="w-4 h-4 text-green-700 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+
+                        <a id="result-mapy-nav-fast" href="#" target="_blank" rel="noopener noreferrer" class="w-full min-h-[46px] bg-sky-50/80 hover:bg-sky-100 border border-sky-200 text-sky-900 font-semibold text-sm rounded-xl px-4 flex items-center justify-between transition group">
+                            <div class="flex items-center gap-2.5">
+                                <span class="w-7 h-7 rounded-lg bg-sky-600 text-white flex items-center justify-center shadow-xs">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                </span>
+                                <span>Naviguj v Mapy.com (Rychlá)</span>
+                            </div>
+                            <svg class="w-4 h-4 text-sky-700 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                    </div>
 
                     <!-- QR kód sekce -->
                     <div class="pt-2 flex flex-col items-center text-center bg-slate-50/70 rounded-xl p-3 border border-slate-100">
@@ -384,18 +406,26 @@
                 <!-- Výběr tvaru oblasti -->
                 <div>
                     <label class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mb-1.5">1. Typ oblasti</label>
-                    <div class="grid grid-cols-3 gap-2">
-                        <button id="shape-btn-rect" onclick="setAreaShape('rectangle')" class="min-h-[46px] rounded-xl border-2 border-brand-600 bg-brand-50/70 text-brand-800 font-semibold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
+                    <div class="grid grid-cols-6 gap-2">
+                        <button id="shape-btn-rect" onclick="setAreaShape('rectangle')" class="col-span-2 min-h-[44px] rounded-xl border-2 border-brand-600 bg-brand-50/70 text-brand-800 font-semibold text-xs flex items-center justify-center gap-1 transition px-1">
                             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" stroke-width="2"></rect></svg>
                             <span>Obdélník</span>
                         </button>
-                        <button id="shape-btn-circle" onclick="setAreaShape('circle')" class="min-h-[46px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
-                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2"></circle></svg>
+                        <button id="shape-btn-circle" onclick="setAreaShape('circle')" class="col-span-2 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1 transition px-1">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2" fill="currentColor" fill-opacity="0.15"></circle></svg>
                             <span>Kruh</span>
                         </button>
-                        <button id="shape-btn-polygon" onclick="setAreaShape('polygon')" class="min-h-[46px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition">
+                        <button id="shape-btn-polygon" onclick="setAreaShape('polygon')" class="col-span-2 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1 transition px-1">
                             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3l8 6-3 10H7L4 9l8-6z"></path></svg>
                             <span>Polygon</span>
+                        </button>
+                        <button id="shape-btn-annulus" onclick="setAreaShape('annulus')" class="col-span-3 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1.5 transition px-2">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2"></circle><circle cx="12" cy="12" r="4" stroke-width="2"></circle></svg>
+                            <span>Mezikruží</span>
+                        </button>
+                        <button id="shape-btn-distance" onclick="setAreaShape('distance')" class="col-span-3 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1.5 transition px-2">
+                            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" stroke-width="2" stroke-dasharray="3 2"></circle><circle cx="12" cy="12" r="1.5" fill="currentColor"></circle></svg>
+                            <span>Kružnice (vzdálenost)</span>
                         </button>
                     </div>
                 </div>
@@ -443,29 +473,58 @@
                     </div>
                 </div>
 
-                <!-- Formulář pro KRUH -->
+                <!-- Formulář pro KRUH / MEZIKRUŽÍ / KRUŽNICI -->
                 <div id="form-circle" class="hidden bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-3">
-                    <div class="flex items-center justify-between">
-                        <span class="text-xs font-bold text-slate-700">Parametry kruhu</span>
-                        <button onclick="setCircleCenterFromMapCenter()" class="text-xs font-semibold text-brand-600 hover:text-brand-700 underline">
-                            Střed z aktuální mapy
-                        </button>
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span id="radial-form-title" class="text-xs font-bold text-slate-700">Parametry kruhu</span>
+                        <div class="flex items-center gap-2.5">
+                            <button onclick="setCircleCenterFromMapCenter()" class="text-xs font-semibold text-brand-600 hover:text-brand-700 underline">
+                                Střed z mapy
+                            </button>
+                            <button onclick="setCircleCenterFromGPS()" class="inline-flex items-center gap-1 text-xs font-semibold text-blue-600 hover:text-blue-700 underline" title="Nastavit střed podle aktuální polohy zařízení">
+                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0013 3.06V1h-2v2.06A8.994 8.994 0 003.06 11H1v2h2.06A8.994 8.994 0 0011 20.94V23h2v-2.06A8.994 8.994 0 0020.94 13H23v-2h-2.06z"></path></svg>
+                                <span>Aktuální poloha</span>
+                            </button>
+                        </div>
                     </div>
                     <div class="grid grid-cols-2 gap-2.5">
                         <div>
                             <label class="block text-[11px] font-medium text-slate-500 mb-1">Střed Lat (Šířka)</label>
-                            <input id="input-circle-lat" type="number" step="any" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualCircle()">
+                            <input id="input-circle-lat" type="number" step="any" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualRadial()">
                         </div>
                         <div>
                             <label class="block text-[11px] font-medium text-slate-500 mb-1">Střed Lon (Délka)</label>
-                            <input id="input-circle-lon" type="number" step="any" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualCircle()">
+                            <input id="input-circle-lon" type="number" step="any" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualRadial()">
                         </div>
                     </div>
-                    <div>
-                        <label class="block text-[11px] font-medium text-slate-500 mb-1">Poloměr kruhu</label>
+
+                    <!-- Poloměr pro Kruh a Kružnici (vzdálenost) -->
+                    <div id="radial-single-radius">
+                        <label id="radial-single-label" class="block text-[11px] font-medium text-slate-500 mb-1">Poloměr kruhu</label>
                         <div class="flex gap-2">
-                            <input id="input-circle-radius" type="number" min="1" step="any" value="5" class="flex-1 h-10 px-3 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualCircle()">
-                            <select id="input-circle-unit" class="h-10 px-3 text-sm font-medium bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 outline-none" onchange="applyManualCircle()">
+                            <input id="input-circle-radius" type="number" min="0" step="any" value="5" class="flex-1 h-10 px-3 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualRadial()">
+                            <select id="input-circle-unit" class="h-10 px-3 text-sm font-medium bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 outline-none" onchange="applyManualRadial()">
+                                <option value="km" selected>km</option>
+                                <option value="m">metry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Min a Max vzdálenost pro Mezikruží -->
+                    <div id="radial-annulus-radii" class="hidden space-y-2">
+                        <div class="grid grid-cols-2 gap-2.5">
+                            <div>
+                                <label class="block text-[11px] font-medium text-slate-500 mb-1">Min. vzdálenost</label>
+                                <input id="input-annulus-min" type="number" min="0" step="any" value="2" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualRadial()">
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-medium text-slate-500 mb-1">Max. vzdálenost</label>
+                                <input id="input-annulus-max" type="number" min="0" step="any" value="5" class="w-full h-10 px-2.5 text-sm bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 focus:border-brand-500 outline-none" onchange="applyManualRadial()">
+                            </div>
+                        </div>
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-[11px] text-slate-500">Jednotka vzdáleností:</span>
+                            <select id="input-annulus-unit" class="h-9 px-3 text-xs font-medium bg-white border border-slate-300 rounded-xl focus:ring-2 focus:ring-brand-500 outline-none" onchange="applyManualRadial()">
                                 <option value="km" selected>km</option>
                                 <option value="m">metry</option>
                             </select>
@@ -722,16 +781,46 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             return { lat: toDeg(lat2), lon: normLon };
         }
 
-        function createGeodesicCircleGeoJSON(centerLat, centerLon, radiusMeters, steps = 72) {
+        function createGeodesicCircleRing(centerLat, centerLon, radiusMeters, steps = 72, reverse = false) {
             const coordinates = [];
             for (let i = 0; i <= steps; i++) {
-                const bearing = (i / steps) * 2 * Math.PI;
+                const idx = reverse ? (steps - i) : i;
+                const bearing = (idx / steps) * 2 * Math.PI;
                 const pt = destinationPoint(centerLat, centerLon, bearing, radiusMeters);
                 coordinates.push([pt.lon, pt.lat]);
             }
+            return coordinates;
+        }
+
+        function createGeodesicCircleGeoJSON(centerLat, centerLon, radiusMeters, steps = 72) {
             return {
                 type: 'Feature',
-                geometry: { type: 'Polygon', coordinates: [coordinates] }
+                geometry: {
+                    type: 'Polygon',
+                    coordinates: [createGeodesicCircleRing(centerLat, centerLon, radiusMeters, steps, false)]
+                }
+            };
+        }
+
+        function createGeodesicCircleLineGeoJSON(centerLat, centerLon, radiusMeters, steps = 96) {
+            return {
+                type: 'Feature',
+                geometry: {
+                    type: 'LineString',
+                    coordinates: createGeodesicCircleRing(centerLat, centerLon, radiusMeters, steps, false)
+                }
+            };
+        }
+
+        function createGeodesicAnnulusGeoJSON(centerLat, centerLon, minRadiusMeters, maxRadiusMeters, steps = 72) {
+            const outer = createGeodesicCircleRing(centerLat, centerLon, maxRadiusMeters, steps, false);
+            const inner = createGeodesicCircleRing(centerLat, centerLon, minRadiusMeters, steps, true);
+            return {
+                type: 'Feature',
+                geometry: {
+                    type: 'Polygon',
+                    coordinates: [outer, inner]
+                }
             };
         }
 
@@ -836,6 +925,12 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             if (area.type === 'circle') {
                 const rKm = area.radiusMeters / 1000;
                 return Math.PI * rKm * rKm;
+            } else if (area.type === 'annulus') {
+                const rMinKm = Math.min(area.minRadiusMeters, area.maxRadiusMeters) / 1000;
+                const rMaxKm = Math.max(area.minRadiusMeters, area.maxRadiusMeters) / 1000;
+                return Math.max(0, Math.PI * (rMaxKm * rMaxKm - rMinKm * rMinKm));
+            } else if (area.type === 'distance') {
+                return 0;
             } else if (area.type === 'rectangle') {
                 const heightM = haversineDistance(area.minLat, area.minLon, area.maxLat, area.minLon);
                 const widthM = haversineDistance((area.minLat + area.maxLat) / 2, area.minLon, (area.minLat + area.maxLat) / 2, area.maxLon);
@@ -1105,6 +1200,7 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                     id: 'selected-area-fill',
                     type: 'fill',
                     source: 'selected-area',
+                    filter: ['==', '$type', 'Polygon'],
                     paint: {
                         'fill-color': '#16a34a',
                         'fill-opacity': 0.18
@@ -1261,9 +1357,15 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             } else {
                 polyActions.classList.add('hidden');
                 map.dragPan.disable();
-                bannerText.textContent = state.activeArea.type === 'rectangle'
-                    ? 'Táhněte prstem nebo myší po mapě pro obdélník.'
-                    : 'Klepněte na střed kruhu a táhněte pro poloměr.';
+                if (state.activeArea.type === 'rectangle') {
+                    bannerText.textContent = 'Táhněte prstem nebo myší po mapě pro obdélník.';
+                } else if (state.activeArea.type === 'annulus') {
+                    bannerText.textContent = 'Klepněte na střed mezikruží a táhněte pro vnější poloměr.';
+                } else if (state.activeArea.type === 'distance') {
+                    bannerText.textContent = 'Klepněte na střed a táhněte pro určení vzdálenosti.';
+                } else {
+                    bannerText.textContent = 'Klepněte na střed kruhu a táhněte pro poloměr.';
+                }
             }
 
             if (window.innerWidth < 768) {
@@ -1565,6 +1667,34 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                         minLon: Math.min(state.drawStartLngLat.lng, currentLngLat.lng),
                         maxLon: Math.max(state.drawStartLngLat.lng, currentLngLat.lng)
                     };
+                } else if (state.activeArea.type === 'annulus') {
+                    const dist = Math.max(50, Math.round(haversineDistance(
+                        state.drawStartLngLat.lat, state.drawStartLngLat.lng,
+                        currentLngLat.lat, currentLngLat.lng
+                    )));
+                    const prevMin = state.activeArea.minRadiusMeters || 0;
+                    state.activeArea = {
+                        ...state.activeArea,
+                        name: 'Vlastní mezikruží',
+                        type: 'annulus',
+                        centerLat: state.drawStartLngLat.lat,
+                        centerLon: state.drawStartLngLat.lng,
+                        minRadiusMeters: prevMin <= dist ? prevMin : Math.round(dist * 0.5),
+                        maxRadiusMeters: dist
+                    };
+                } else if (state.activeArea.type === 'distance') {
+                    const dist = Math.max(10, Math.round(haversineDistance(
+                        state.drawStartLngLat.lat, state.drawStartLngLat.lng,
+                        currentLngLat.lat, currentLngLat.lng
+                    )));
+                    state.activeArea = {
+                        ...state.activeArea,
+                        name: 'Vlastní kružnice',
+                        type: 'distance',
+                        centerLat: state.drawStartLngLat.lat,
+                        centerLon: state.drawStartLngLat.lng,
+                        radiusMeters: dist
+                    };
                 } else {
                     const dist = haversineDistance(
                         state.drawStartLngLat.lat, state.drawStartLngLat.lng,
@@ -1593,18 +1723,36 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                     endLngLat.lat, endLngLat.lng
                 );
 
-                if (state.activeArea.type === 'circle' && dist < 20) {
-                    const inputRadius = parseFloat(document.getElementById('input-circle-radius').value) || 5;
+                if ((state.activeArea.type === 'circle' || state.activeArea.type === 'distance') && dist < 20) {
+                    const inputRadius = parseFloat(document.getElementById('input-circle-radius').value);
+                    const safeRadius = isNaN(inputRadius) ? 5 : Math.max(0, inputRadius);
                     const unit = document.getElementById('input-circle-unit').value;
-                    const radiusMeters = unit === 'km' ? inputRadius * 1000 : inputRadius;
+                    const radiusMeters = unit === 'km' ? safeRadius * 1000 : safeRadius;
 
                     state.activeArea = {
                         ...state.activeArea,
-                        name: 'Vlastní kruh',
-                        type: 'circle',
+                        name: state.activeArea.type === 'distance' ? 'Vlastní kružnice' : 'Vlastní kruh',
+                        type: state.activeArea.type,
                         centerLat: state.drawStartLngLat.lat,
                         centerLon: state.drawStartLngLat.lng,
-                        radiusMeters: Math.max(10, radiusMeters)
+                        radiusMeters: state.activeArea.type === 'distance' ? radiusMeters : Math.max(10, radiusMeters)
+                    };
+                    updateAreaOnMap();
+                    syncAreaInputsFromState();
+                } else if (state.activeArea.type === 'annulus' && dist < 20) {
+                    const unit = document.getElementById('input-annulus-unit').value;
+                    const mult = unit === 'km' ? 1000 : 1;
+                    const r1 = Math.max(0, (parseFloat(document.getElementById('input-annulus-min').value) || 0) * mult);
+                    const r2 = Math.max(0, (parseFloat(document.getElementById('input-annulus-max').value) || 0) * mult);
+
+                    state.activeArea = {
+                        ...state.activeArea,
+                        name: 'Vlastní mezikruží',
+                        type: 'annulus',
+                        centerLat: state.drawStartLngLat.lat,
+                        centerLon: state.drawStartLngLat.lng,
+                        minRadiusMeters: Math.min(r1, r2),
+                        maxRadiusMeters: Math.max(r1, r2)
                     };
                     updateAreaOnMap();
                     syncAreaInputsFromState();
@@ -1700,6 +1848,30 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                     type: 'Feature',
                     geometry: { type: 'Point', coordinates: [area.centerLon, area.centerLat] }
                 });
+            } else if (area.type === 'annulus') {
+                const rMin = Math.min(area.minRadiusMeters, area.maxRadiusMeters);
+                const rMax = Math.max(area.minRadiusMeters, area.maxRadiusMeters);
+                if (rMax <= 0) {
+                    geoJsonFeature = { type: 'FeatureCollection', features: [] };
+                } else if (Math.abs(rMax - rMin) < 0.01) {
+                    geoJsonFeature = createGeodesicCircleLineGeoJSON(area.centerLat, area.centerLon, rMax);
+                } else if (rMin <= 0) {
+                    geoJsonFeature = createGeodesicCircleGeoJSON(area.centerLat, area.centerLon, rMax);
+                } else {
+                    geoJsonFeature = createGeodesicAnnulusGeoJSON(area.centerLat, area.centerLon, rMin, rMax);
+                }
+                map.getSource('circle-center').setData({
+                    type: 'Feature',
+                    geometry: { type: 'Point', coordinates: [area.centerLon, area.centerLat] }
+                });
+            } else if (area.type === 'distance') {
+                geoJsonFeature = area.radiusMeters > 0
+                    ? createGeodesicCircleLineGeoJSON(area.centerLat, area.centerLon, area.radiusMeters)
+                    : { type: 'FeatureCollection', features: [] };
+                map.getSource('circle-center').setData({
+                    type: 'Feature',
+                    geometry: { type: 'Point', coordinates: [area.centerLon, area.centerLat] }
+                });
             } else if (area.type === 'polygon') {
                 geoJsonFeature = createPolygonGeoJSON(area);
                 map.getSource('circle-center').setData({ type: 'FeatureCollection', features: [] });
@@ -1716,11 +1888,15 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
 
             if (area.type === 'rectangle') {
                 bounds = new maplibregl.LngLatBounds([area.minLon, area.minLat], [area.maxLon, area.maxLat]);
-            } else if (area.type === 'circle') {
-                const north = destinationPoint(area.centerLat, area.centerLon, 0, area.radiusMeters);
-                const south = destinationPoint(area.centerLat, area.centerLon, Math.PI, area.radiusMeters);
-                const east = destinationPoint(area.centerLat, area.centerLon, Math.PI / 2, area.radiusMeters);
-                const west = destinationPoint(area.centerLat, area.centerLon, (3 * Math.PI) / 2, area.radiusMeters);
+            } else if (area.type === 'circle' || area.type === 'annulus' || area.type === 'distance') {
+                const r = area.type === 'annulus'
+                    ? Math.max(area.minRadiusMeters, area.maxRadiusMeters)
+                    : area.radiusMeters;
+                const safeR = Math.max(r, 100);
+                const north = destinationPoint(area.centerLat, area.centerLon, 0, safeR);
+                const south = destinationPoint(area.centerLat, area.centerLon, Math.PI, safeR);
+                const east = destinationPoint(area.centerLat, area.centerLon, Math.PI / 2, safeR);
+                const west = destinationPoint(area.centerLat, area.centerLon, (3 * Math.PI) / 2, safeR);
                 bounds = new maplibregl.LngLatBounds([west.lon, south.lat], [east.lon, north.lat]);
             } else if (area.type === 'polygon') {
                 const parts = getPolygonParts(area);
@@ -1745,28 +1921,57 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             map.fitBounds(bounds, { padding, duration: animate ? 800 : 0, maxZoom: 15 });
         }
 
+        function isRadialShape(shape) {
+            return shape === 'circle' || shape === 'annulus' || shape === 'distance';
+        }
+
+        function updateRadialFormVisibility(shape) {
+            const titleEl = document.getElementById('radial-form-title');
+            const singleBlock = document.getElementById('radial-single-radius');
+            const singleLabel = document.getElementById('radial-single-label');
+            const annulusBlock = document.getElementById('radial-annulus-radii');
+
+            if (shape === 'annulus') {
+                titleEl.textContent = 'Parametry mezikruží';
+                singleBlock.classList.add('hidden');
+                annulusBlock.classList.remove('hidden');
+            } else if (shape === 'distance') {
+                titleEl.textContent = 'Parametry kružnice (vzdálenosti)';
+                singleLabel.textContent = 'Přesná vzdálenost od středu';
+                singleBlock.classList.remove('hidden');
+                annulusBlock.classList.add('hidden');
+            } else {
+                titleEl.textContent = 'Parametry kruhu';
+                singleLabel.textContent = 'Poloměr kruhu';
+                singleBlock.classList.remove('hidden');
+                annulusBlock.classList.add('hidden');
+            }
+        }
+
         function setAreaShape(shape) {
             stopPolygonEditMode(false);
             cancelDrawing();
 
-            const btnRect = document.getElementById('shape-btn-rect');
-            const btnCircle = document.getElementById('shape-btn-circle');
-            const btnPoly = document.getElementById('shape-btn-polygon');
-            const formRect = document.getElementById('form-rectangle');
-            const formCircle = document.getElementById('form-circle');
-            const formPoly = document.getElementById('form-polygon');
+            const activeTop = 'col-span-2 min-h-[44px] rounded-xl border-2 border-brand-600 bg-brand-50/70 text-brand-800 font-semibold text-xs flex items-center justify-center gap-1 transition px-1';
+            const idleTop = 'col-span-2 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1 transition px-1';
+            const activeBot = 'col-span-3 min-h-[44px] rounded-xl border-2 border-brand-600 bg-brand-50/70 text-brand-800 font-semibold text-xs flex items-center justify-center gap-1.5 transition px-2';
+            const idleBot = 'col-span-3 min-h-[44px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs flex items-center justify-center gap-1.5 transition px-2';
+
+            document.getElementById('shape-btn-rect').className = shape === 'rectangle' ? activeTop : idleTop;
+            document.getElementById('shape-btn-circle').className = shape === 'circle' ? activeTop : idleTop;
+            document.getElementById('shape-btn-polygon').className = shape === 'polygon' ? activeTop : idleTop;
+            document.getElementById('shape-btn-annulus').className = shape === 'annulus' ? activeBot : idleBot;
+            document.getElementById('shape-btn-distance').className = shape === 'distance' ? activeBot : idleBot;
+
+            document.getElementById('form-rectangle').classList.toggle('hidden', shape !== 'rectangle');
+            document.getElementById('form-circle').classList.toggle('hidden', !isRadialShape(shape));
+            document.getElementById('form-polygon').classList.toggle('hidden', shape !== 'polygon');
+
+            if (isRadialShape(shape)) {
+                updateRadialFormVisibility(shape);
+            }
+
             const helpText = document.getElementById('draw-help-text');
-
-            const activeBtnCls = 'min-h-[46px] rounded-xl border-2 border-brand-600 bg-brand-50/70 text-brand-800 font-semibold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition';
-            const idleBtnCls = 'min-h-[46px] rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:bg-slate-50 font-semibold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition';
-
-            btnRect.className = shape === 'rectangle' ? activeBtnCls : idleBtnCls;
-            btnCircle.className = shape === 'circle' ? activeBtnCls : idleBtnCls;
-            btnPoly.className = shape === 'polygon' ? activeBtnCls : idleBtnCls;
-
-            formRect.classList.toggle('hidden', shape !== 'rectangle');
-            formCircle.classList.toggle('hidden', shape !== 'circle');
-            formPoly.classList.toggle('hidden', shape !== 'polygon');
 
             if (shape === 'rectangle') {
                 helpText.textContent = 'Klepněte na tlačítko níže a poté táhněte prstem nebo myší po mapě pro nakreslení obdélníku.';
@@ -1781,14 +1986,34 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             } else if (shape === 'circle') {
                 helpText.textContent = 'Klepněte na tlačítko níže, poté klepněte na střed kruhu na mapě a táhněte pro určení poloměru.';
                 if (state.activeArea.type !== 'circle') {
-                    const b = getActiveAreaBounds();
-                    const cLat = (b.minLat + b.maxLat) / 2;
-                    const cLon = (b.minLon + b.maxLon) / 2;
-                    const r = Math.max(200, Math.round(haversineDistance(cLat, cLon, b.maxLat, cLon)));
+                    const c = getRadialSeedFromCurrent();
                     state.activeArea = {
                         name: 'Vlastní kruh',
                         type: 'circle',
-                        centerLat: cLat, centerLon: cLon, radiusMeters: r
+                        centerLat: c.lat, centerLon: c.lon, radiusMeters: Math.max(200, c.radius)
+                    };
+                }
+            } else if (shape === 'annulus') {
+                helpText.textContent = 'Klepněte na tlačítko níže, poté klepněte na střed mezikruží na mapě a táhněte pro vnější vzdálenost.';
+                if (state.activeArea.type !== 'annulus') {
+                    const c = getRadialSeedFromCurrent();
+                    const rMax = Math.max(200, c.radius);
+                    state.activeArea = {
+                        name: 'Vlastní mezikruží',
+                        type: 'annulus',
+                        centerLat: c.lat, centerLon: c.lon,
+                        minRadiusMeters: Math.round(rMax * 0.4),
+                        maxRadiusMeters: rMax
+                    };
+                }
+            } else if (shape === 'distance') {
+                helpText.textContent = 'Klepněte na tlačítko níže, poté klepněte na střed na mapě a táhněte pro určení vzdálenosti.';
+                if (state.activeArea.type !== 'distance') {
+                    const c = getRadialSeedFromCurrent();
+                    state.activeArea = {
+                        name: 'Vlastní kružnice',
+                        type: 'distance',
+                        centerLat: c.lat, centerLon: c.lon, radiusMeters: Math.max(100, c.radius)
                     };
                 }
             } else if (shape === 'polygon') {
@@ -1812,16 +2037,35 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             updateAreaOnMap();
         }
 
+        function getRadialSeedFromCurrent() {
+            const area = state.activeArea;
+            if (area && isRadialShape(area.type)) {
+                const r = area.type === 'annulus'
+                    ? Math.max(area.minRadiusMeters, area.maxRadiusMeters)
+                    : area.radiusMeters;
+                return { lat: area.centerLat, lon: area.centerLon, radius: r };
+            }
+            const b = getActiveAreaBounds();
+            const lat = (b.minLat + b.maxLat) / 2;
+            const lon = (b.minLon + b.maxLon) / 2;
+            const radius = Math.round(haversineDistance(lat, lon, b.maxLat, lon));
+            return { lat, lon, radius };
+        }
+
         function getActiveAreaBounds() {
             const area = state.activeArea;
             if (area.type === 'rectangle') {
                 return { minLat: area.minLat, maxLat: area.maxLat, minLon: area.minLon, maxLon: area.maxLon };
             }
-            if (area.type === 'circle') {
-                const n = destinationPoint(area.centerLat, area.centerLon, 0, area.radiusMeters).lat;
-                const s = destinationPoint(area.centerLat, area.centerLon, Math.PI, area.radiusMeters).lat;
-                const e = destinationPoint(area.centerLat, area.centerLon, Math.PI / 2, area.radiusMeters).lon;
-                const w = destinationPoint(area.centerLat, area.centerLon, (3 * Math.PI) / 2, area.radiusMeters).lon;
+            if (isRadialShape(area.type)) {
+                const r = area.type === 'annulus'
+                    ? Math.max(area.minRadiusMeters, area.maxRadiusMeters)
+                    : area.radiusMeters;
+                const safeR = Math.max(r, 100);
+                const n = destinationPoint(area.centerLat, area.centerLon, 0, safeR).lat;
+                const s = destinationPoint(area.centerLat, area.centerLon, Math.PI, safeR).lat;
+                const e = destinationPoint(area.centerLat, area.centerLon, Math.PI / 2, safeR).lon;
+                const w = destinationPoint(area.centerLat, area.centerLon, (3 * Math.PI) / 2, safeR).lon;
                 return { minLat: s, maxLat: n, minLon: w, maxLon: e };
             }
             const parts = getPolygonParts(area);
@@ -1838,6 +2082,19 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             return { minLat, maxLat, minLon, maxLon };
         }
 
+        function formatRadiusInput(meters, unitEl, valEl) {
+            if (meters >= 1000 && meters % 100 === 0) {
+                unitEl.value = 'km';
+                valEl.value = (meters / 1000).toFixed(2).replace(/\.00$/, '');
+            } else if (meters >= 1000) {
+                unitEl.value = 'km';
+                valEl.value = (meters / 1000).toFixed(3).replace(/\.?0+$/, '');
+            } else {
+                unitEl.value = 'm';
+                valEl.value = Math.round(meters);
+            }
+        }
+
         function syncAreaInputsFromState() {
             const area = state.activeArea;
             if (!area) return;
@@ -1847,17 +2104,32 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                 document.getElementById('input-rect-maxLat').value = Number(area.maxLat).toFixed(6);
                 document.getElementById('input-rect-minLon').value = Number(area.minLon).toFixed(6);
                 document.getElementById('input-rect-maxLon').value = Number(area.maxLon).toFixed(6);
-            } else if (area.type === 'circle') {
+            } else if (area.type === 'circle' || area.type === 'distance') {
+                updateRadialFormVisibility(area.type);
                 document.getElementById('input-circle-lat').value = Number(area.centerLat).toFixed(6);
                 document.getElementById('input-circle-lon').value = Number(area.centerLon).toFixed(6);
-                const unitEl = document.getElementById('input-circle-unit');
-                const valEl = document.getElementById('input-circle-radius');
-                if (area.radiusMeters >= 1000 && area.radiusMeters % 100 === 0) {
+                formatRadiusInput(
+                    area.radiusMeters,
+                    document.getElementById('input-circle-unit'),
+                    document.getElementById('input-circle-radius')
+                );
+            } else if (area.type === 'annulus') {
+                updateRadialFormVisibility('annulus');
+                document.getElementById('input-circle-lat').value = Number(area.centerLat).toFixed(6);
+                document.getElementById('input-circle-lon').value = Number(area.centerLon).toFixed(6);
+                const unitEl = document.getElementById('input-annulus-unit');
+                const minEl = document.getElementById('input-annulus-min');
+                const maxEl = document.getElementById('input-annulus-max');
+                const rMin = Math.min(area.minRadiusMeters, area.maxRadiusMeters);
+                const rMax = Math.max(area.minRadiusMeters, area.maxRadiusMeters);
+                if (rMax >= 1000 || (rMin >= 1000)) {
                     unitEl.value = 'km';
-                    valEl.value = (area.radiusMeters / 1000).toFixed(2).replace(/\.00$/, '');
+                    minEl.value = (rMin / 1000).toFixed(3).replace(/\.?0+$/, '');
+                    maxEl.value = (rMax / 1000).toFixed(3).replace(/\.?0+$/, '');
                 } else {
                     unitEl.value = 'm';
-                    valEl.value = Math.round(area.radiusMeters);
+                    minEl.value = Math.round(rMin);
+                    maxEl.value = Math.round(rMax);
                 }
             } else if (area.type === 'polygon') {
                 const vCount = countPolygonVertices(area);
@@ -1892,27 +2164,51 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             fitActiveArea();
         }
 
-        function applyManualCircle() {
+        function applyManualRadial() {
+            const type = state.activeArea && isRadialShape(state.activeArea.type)
+                ? state.activeArea.type
+                : 'circle';
             const lat = parseFloat(document.getElementById('input-circle-lat').value);
             const lon = parseFloat(document.getElementById('input-circle-lon').value);
-            const rawRadius = parseFloat(document.getElementById('input-circle-radius').value);
-            const unit = document.getElementById('input-circle-unit').value;
 
-            if ([lat, lon, rawRadius].some(isNaN) || rawRadius <= 0) return;
+            if (isNaN(lat) || isNaN(lon)) return;
             if (lat < -90 || lat > 90 || lon < -180 || lon > 180) {
                 showToast('Neplatné souřadnice středu.', 'error');
                 return;
             }
 
-            const radiusMeters = unit === 'km' ? rawRadius * 1000 : rawRadius;
+            if (type === 'annulus') {
+                const rawMin = parseFloat(document.getElementById('input-annulus-min').value);
+                const rawMax = parseFloat(document.getElementById('input-annulus-max').value);
+                const unit = document.getElementById('input-annulus-unit').value;
+                if (isNaN(rawMin) || isNaN(rawMax) || rawMin < 0 || rawMax < 0) return;
 
-            state.activeArea = {
-                name: 'Upravený kruh',
-                type: 'circle',
-                centerLat: lat,
-                centerLon: lon,
-                radiusMeters: Math.min(radiusMeters, 5000000)
-            };
+                const mult = unit === 'km' ? 1000 : 1;
+                const r1 = Math.min(rawMin * mult, 5000000);
+                const r2 = Math.min(rawMax * mult, 5000000);
+
+                state.activeArea = {
+                    name: 'Upravené mezikruží',
+                    type: 'annulus',
+                    centerLat: lat,
+                    centerLon: lon,
+                    minRadiusMeters: Math.min(r1, r2),
+                    maxRadiusMeters: Math.max(r1, r2)
+                };
+            } else {
+                const rawRadius = parseFloat(document.getElementById('input-circle-radius').value);
+                const unit = document.getElementById('input-circle-unit').value;
+                if (isNaN(rawRadius) || rawRadius < 0 || (type === 'circle' && rawRadius <= 0)) return;
+
+                const radiusMeters = Math.min(unit === 'km' ? rawRadius * 1000 : rawRadius, 5000000);
+                state.activeArea = {
+                    name: type === 'distance' ? 'Upravená kružnice' : 'Upravený kruh',
+                    type,
+                    centerLat: lat,
+                    centerLon: lon,
+                    radiusMeters
+                };
+            }
 
             updateAreaOnMap();
             fitActiveArea();
@@ -1936,22 +2232,72 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             showToast('Obdélník nastaven podle aktuální mapy.', 'success');
         }
 
-        function setCircleCenterFromMapCenter() {
-            const center = map.getCenter();
-            const rawRadius = parseFloat(document.getElementById('input-circle-radius').value) || 5;
-            const unit = document.getElementById('input-circle-unit').value;
-            const radiusMeters = unit === 'km' ? rawRadius * 1000 : rawRadius;
+        function applyCenterToRadialArea(lat, lon, sourceLabel) {
+            document.getElementById('input-circle-lat').value = Number(lat).toFixed(6);
+            document.getElementById('input-circle-lon').value = Number(lon).toFixed(6);
 
-            state.activeArea = {
-                name: 'Kruh ve středu mapy',
-                type: 'circle',
-                centerLat: center.lat,
-                centerLon: center.lng,
-                radiusMeters
-            };
+            const type = state.activeArea && isRadialShape(state.activeArea.type)
+                ? state.activeArea.type
+                : 'circle';
+
+            if (type === 'annulus') {
+                const unit = document.getElementById('input-annulus-unit').value;
+                const mult = unit === 'km' ? 1000 : 1;
+                const r1 = Math.max(0, (parseFloat(document.getElementById('input-annulus-min').value) || 0) * mult);
+                const r2 = Math.max(0, (parseFloat(document.getElementById('input-annulus-max').value) || 0) * mult);
+                state.activeArea = {
+                    name: `Mezikruží (${sourceLabel})`,
+                    type: 'annulus',
+                    centerLat: lat,
+                    centerLon: lon,
+                    minRadiusMeters: Math.min(r1, r2),
+                    maxRadiusMeters: Math.max(r1, r2)
+                };
+            } else {
+                const rawRadius = parseFloat(document.getElementById('input-circle-radius').value);
+                const safeRadius = isNaN(rawRadius) ? 5 : Math.max(0, rawRadius);
+                const unit = document.getElementById('input-circle-unit').value;
+                const radiusMeters = unit === 'km' ? safeRadius * 1000 : safeRadius;
+                state.activeArea = {
+                    name: `${type === 'distance' ? 'Kružnice' : 'Kruh'} (${sourceLabel})`,
+                    type,
+                    centerLat: lat,
+                    centerLon: lon,
+                    radiusMeters
+                };
+            }
+
             syncAreaInputsFromState();
             updateAreaOnMap();
-            showToast('Střed kruhu umístěn do středu mapy.', 'success');
+        }
+
+        function setCircleCenterFromMapCenter() {
+            const center = map.getCenter();
+            applyCenterToRadialArea(center.lat, center.lng, 'střed mapy');
+            showToast('Střed umístěn do středu mapy.', 'success');
+        }
+
+        function setCircleCenterFromGPS() {
+            if (!navigator.geolocation) {
+                showToast('Váš prohlížeč nepodporuje zjištění aktuální polohy.', 'error');
+                return;
+            }
+            showToast('Zjišťuji aktuální polohu...', 'info');
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    applyCenterToRadialArea(pos.coords.latitude, pos.coords.longitude, 'moje poloha');
+                    fitActiveArea();
+                    showToast('Střed nastaven na vaši aktuální polohu.', 'success');
+                },
+                (err) => {
+                    let msg = 'Nepodařilo se zjistit polohu.';
+                    if (err.code === 1) msg = 'Přístup k poloze byl odepřen.';
+                    else if (err.code === 2) msg = 'Poloha není momentálně dostupná.';
+                    else if (err.code === 3) msg = 'Vypršel časový limit pro zjištění polohy.';
+                    showToast(msg, 'error');
+                },
+                { enableHighAccuracy: true, timeout: 10000, maximumAge: 30000 }
+            );
         }
 
         /**
@@ -2224,6 +2570,21 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                 const pt = destinationPoint(area.centerLat, area.centerLon, theta, distance);
                 lat = pt.lat;
                 lon = pt.lon;
+            } else if (area.type === 'annulus') {
+                const theta = Math.random() * 2 * Math.PI;
+                const rMin = Math.min(area.minRadiusMeters, area.maxRadiusMeters);
+                const rMax = Math.max(area.minRadiusMeters, area.maxRadiusMeters);
+                const distance = (rMin === rMax)
+                    ? rMin
+                    : Math.sqrt(rMin * rMin + Math.random() * (rMax * rMax - rMin * rMin));
+                const pt = destinationPoint(area.centerLat, area.centerLon, theta, distance);
+                lat = pt.lat;
+                lon = pt.lon;
+            } else if (area.type === 'distance') {
+                const theta = Math.random() * 2 * Math.PI;
+                const pt = destinationPoint(area.centerLat, area.centerLon, theta, area.radiusMeters);
+                lat = pt.lat;
+                lon = pt.lon;
             } else if (area.type === 'polygon') {
                 const pt = sampleRandomPointInPolygon(area);
                 if (!pt) {
@@ -2256,12 +2617,16 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             const latStr = pt.lat.toFixed(6);
             const lonStr = pt.lon.toFixed(6);
             const mapyUrl = `https://mapy.com/fnc/v1/showmap?mapset=outdoor&center=${lonStr},${latStr}&marker=true`;
+            const mapyNavHikingUrl = `https://mapy.com/fnc/v1/route?mapset=outdoor&end=${lonStr},${latStr}&routeType=foot_hiking`;
+            const mapyNavFastUrl = `https://mapy.com/fnc/v1/route?mapset=outdoor&end=${lonStr},${latStr}&routeType=foot_fast`;
 
             document.getElementById('result-placeholder').classList.add('hidden');
             document.getElementById('result-card').classList.remove('hidden');
 
             document.getElementById('result-coords-text').textContent = `${latStr}, ${lonStr}`;
             document.getElementById('result-mapy-link').href = mapyUrl;
+            document.getElementById('result-mapy-nav-hiking').href = mapyNavHikingUrl;
+            document.getElementById('result-mapy-nav-fast').href = mapyNavFastUrl;
             document.getElementById('result-url-preview').textContent = mapyUrl;
 
             if (!qrInstance) {
@@ -2281,6 +2646,10 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                     <div class="font-mono text-slate-600">${latStr}, ${lonStr}</div>
                     <div class="flex flex-col gap-1 pt-1">
                         <a href="${mapyUrl}" target="_blank" rel="noopener noreferrer" class="text-center py-1 px-2 rounded-lg bg-emerald-600 text-white font-semibold hover:bg-emerald-700">Otevřít v Mapy.com</a>
+                        <div class="grid grid-cols-2 gap-1">
+                            <a href="${mapyNavHikingUrl}" target="_blank" rel="noopener noreferrer" class="text-center py-1 px-1.5 rounded-lg bg-green-100 text-green-900 font-semibold hover:bg-green-200">Nav. Turist.</a>
+                            <a href="${mapyNavFastUrl}" target="_blank" rel="noopener noreferrer" class="text-center py-1 px-1.5 rounded-lg bg-sky-100 text-sky-900 font-semibold hover:bg-sky-200">Nav. Rychlá</a>
+                        </div>
                         <button onclick="openDetailFromPopup()" class="md:hidden text-center py-1 px-2 rounded-lg bg-slate-100 text-slate-700 font-semibold hover:bg-slate-200">Zobrazit QR a detail</button>
                     </div>
                 </div>
@@ -2692,11 +3061,20 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
                 const areaKm2 = calculateAreaKm2(area);
                 const areaStr = areaKm2 < 1 ? `${(areaKm2 * 100).toFixed(1)} ha` : `${areaKm2.toFixed(1)} km²`;
 
+                const fmtR = (m) => m >= 1000 ? `${(m / 1000).toFixed(2).replace(/\.00$/, '')} km` : `${Math.round(m)} m`;
                 let subtitle = '';
                 if (area.type === 'rectangle') {
                     subtitle = `Obdélník • ${areaStr}`;
                 } else if (area.type === 'circle') {
-                    subtitle = `Kruh (r = ${(area.radiusMeters / 1000).toFixed(2)} km) • ${areaStr}`;
+                    subtitle = `Kruh (r = ${fmtR(area.radiusMeters)}) • ${areaStr}`;
+                } else if (area.type === 'annulus') {
+                    const rMin = Math.min(area.minRadiusMeters, area.maxRadiusMeters);
+                    const rMax = Math.max(area.minRadiusMeters, area.maxRadiusMeters);
+                    subtitle = rMin === rMax
+                        ? `Mezikruží (${fmtR(rMin)}) • obvod`
+                        : `Mezikruží (${fmtR(rMin)} – ${fmtR(rMax)}) • ${areaStr}`;
+                } else if (area.type === 'distance') {
+                    subtitle = `Kružnice (vzdálenost ${fmtR(area.radiusMeters)})`;
                 } else {
                     subtitle = `Polygon (${countPolygonVertices(area).toLocaleString('cs-CZ')} bodů) • ${areaStr}`;
                 }
@@ -2755,7 +3133,7 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
 
                     let addedCount = 0;
                     imported.forEach(item => {
-                        if (item.name && (item.type === 'rectangle' || item.type === 'circle' || item.type === 'polygon')) {
+                        if (item.name && (item.type === 'rectangle' || item.type === 'circle' || item.type === 'annulus' || item.type === 'distance' || item.type === 'polygon')) {
                             state.savedAreas.push({
                                 ...item,
                                 id: 'imp-' + Date.now() + '-' + Math.random().toString(36).slice(2, 6)
@@ -2798,11 +3176,13 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             });
 
             if (tabName === 'area' && state.activeArea) {
-                // Ujistit se, že formulář odpovídá aktivnímu typu oblasti
                 const shape = state.activeArea.type;
                 document.getElementById('form-rectangle').classList.toggle('hidden', shape !== 'rectangle');
-                document.getElementById('form-circle').classList.toggle('hidden', shape !== 'circle');
+                document.getElementById('form-circle').classList.toggle('hidden', !isRadialShape(shape));
                 document.getElementById('form-polygon').classList.toggle('hidden', shape !== 'polygon');
+                if (isRadialShape(shape)) {
+                    updateRadialFormVisibility(shape);
+                }
             }
 
             if (expandSheet && window.innerWidth < 768 && state.isMobileSheetMinimized) {
@@ -2835,12 +3215,20 @@ nebo GeoJSON / WKT POLYGON((14.41 50.08, ...))' class="w-full flex-1 min-h-[140p
             const areaKm2 = calculateAreaKm2(area);
             const areaStr = areaKm2 < 1 ? `${(areaKm2 * 100).toFixed(1)} ha` : `${areaKm2.toFixed(1)} km²`;
 
+            const fmtR = (m) => m >= 1000 ? `${(m / 1000).toFixed(2).replace(/\.00$/, '')} km` : `${Math.round(m)} m`;
             let detailsText = '';
             if (area.type === 'rectangle') {
                 detailsText = `Obdélník • cca ${areaStr}`;
             } else if (area.type === 'circle') {
-                const rStr = area.radiusMeters >= 1000 ? `${(area.radiusMeters / 1000).toFixed(2)} km` : `${area.radiusMeters} m`;
-                detailsText = `Kruh (r = ${rStr}) • cca ${areaStr}`;
+                detailsText = `Kruh (r = ${fmtR(area.radiusMeters)}) • cca ${areaStr}`;
+            } else if (area.type === 'annulus') {
+                const rMin = Math.min(area.minRadiusMeters, area.maxRadiusMeters);
+                const rMax = Math.max(area.minRadiusMeters, area.maxRadiusMeters);
+                detailsText = rMin === rMax
+                    ? `Mezikruží (${fmtR(rMin)}) • přesná vzdálenost`
+                    : `Mezikruží (${fmtR(rMin)} – ${fmtR(rMax)}) • cca ${areaStr}`;
+            } else if (area.type === 'distance') {
+                detailsText = `Kružnice • vzdálenost ${fmtR(area.radiusMeters)}`;
             } else {
                 detailsText = `Polygon (${countPolygonVertices(area).toLocaleString('cs-CZ')} bodů) • cca ${areaStr}`;
             }
